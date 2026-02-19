@@ -1,0 +1,70 @@
+body {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 16px;
+    background: #ffffff;
+}
+
+.card-title {
+    color: #2d3748;
+    font-size: 1.75rem;
+}
+
+.form-control {
+    border-radius: 10px;
+    border: 1.5px solid #e2e8f0;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus {
+    border-color: #11998e;
+    box-shadow: 0 0 0 0.2rem rgba(17, 153, 142, 0.25);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #fff;
+    transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.btn-success:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    color: #fff;
+}
+
+.btn-success:active {
+    transform: translateY(0);
+}
+
+.btn-outline-secondary {
+    border-radius: 0 10px 10px 0;
+    border-left: none;
+}
+
+.input-group .form-control {
+    border-right: none;
+    border-radius: 10px 0 0 10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+#alert-box {
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
